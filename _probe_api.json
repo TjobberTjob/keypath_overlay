@@ -1,0 +1,635 @@
+{
+  "data": {
+    "characterData": {
+      "character": {
+        "dps": {
+          "allStars": [
+            {
+              "partition": 1,
+              "points": 574.767,
+              "possiblePoints": 960,
+              "rank": 5243,
+              "rankPercent": 89.94301939642769,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "regionRank": 2838,
+              "serverRank": 175,
+              "spec": "Elemental",
+              "total": 52123
+            }
+          ],
+          "bestPerformanceAverage": 55.87362684583741,
+          "difficulty": 10,
+          "medianPerformanceAverage": 45.56579141278563,
+          "metric": "dps",
+          "partition": 1,
+          "rankings": [
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 36,
+                "possiblePoints": 120,
+                "rank": 30907,
+                "rankPercent": 9.829321663019694,
+                "regionRank": 16313,
+                "serverRank": 856,
+                "total": 34275
+              },
+              "bestAmount": 120053446.64953,
+              "bestRank": {
+                "affixes": 845,
+                "class": 9,
+                "fight_metadata": 912669,
+                "ilvl": 6,
+                "leaderboard": 0,
+                "per_second_amount": 120053446.64953,
+                "rank_id": 38282099,
+                "score": 242.39497916667,
+                "spec": 1,
+                "speed": -238794959
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 112526,
+                "name": "Algeth'ar Academy"
+              },
+              "fastestKill": -118794959,
+              "lockedIn": true,
+              "medianPercent": 13.3292,
+              "rankPercent": 13.3292,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 1
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 88.05,
+                "possiblePoints": 120,
+                "rank": 8508,
+                "rankPercent": 76.1153381812056,
+                "regionRank": 4407,
+                "serverRank": 271,
+                "total": 35617
+              },
+              "bestAmount": 280108905.89407,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912666,
+                "ilvl": 14,
+                "leaderboard": 0,
+                "per_second_amount": 280108905.89407,
+                "rank_id": 59632806,
+                "score": 400.4846875,
+                "spec": 1,
+                "speed": -558258367
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12811,
+                "name": "Magisters' Terrace"
+              },
+              "fastestKill": -278258367,
+              "lockedIn": false,
+              "medianPercent": 75.00303130228497,
+              "rankPercent": 89.98871476669925,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 3
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 42,
+                "possiblePoints": 120,
+                "rank": 25928,
+                "rankPercent": 13.800784626637409,
+                "regionRank": 13467,
+                "serverRank": 712,
+                "total": 30078
+              },
+              "bestAmount": 140063549.94067,
+              "bestRank": {
+                "affixes": 844,
+                "class": 9,
+                "fight_metadata": 912670,
+                "ilvl": 7,
+                "leaderboard": 0,
+                "per_second_amount": 140063549.94067,
+                "rank_id": 45324063,
+                "score": 266.56708333333,
+                "spec": 1,
+                "speed": -278366742
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12874,
+                "name": "Maisara Caverns"
+              },
+              "fastestKill": -138366742,
+              "lockedIn": true,
+              "medianPercent": 13.3298,
+              "rankPercent": 15.0017,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 3
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 54,
+                "possiblePoints": 120,
+                "rank": 29506,
+                "rankPercent": 20.67055628747345,
+                "regionRank": 15003,
+                "serverRank": 828,
+                "total": 37193
+              },
+              "bestAmount": 180067935.06034,
+              "bestRank": {
+                "affixes": 844,
+                "class": 9,
+                "fight_metadata": 912671,
+                "ilvl": 9,
+                "leaderboard": 0,
+                "per_second_amount": 180067935.06034,
+                "rank_id": 47092255,
+                "score": 294.34775,
+                "spec": 1,
+                "speed": -358408692
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12915,
+                "name": "Nexus-Point Xenas"
+              },
+              "fastestKill": -178408692,
+              "lockedIn": true,
+              "medianPercent": 22.0347,
+              "rankPercent": 22.0347,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 1
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 86.81,
+                "possiblePoints": 120,
+                "rank": 9104,
+                "rankPercent": 74.86539470414446,
+                "regionRank": 4740,
+                "serverRank": 289,
+                "total": 36217
+              },
+              "bestAmount": 240121577.21271,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912672,
+                "ilvl": 12,
+                "leaderboard": 0,
+                "per_second_amount": 240121577.21271,
+                "rank_id": 53979606,
+                "score": 374.67089583333,
+                "spec": 1,
+                "speed": -478664203
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 10658,
+                "name": "Pit of Saron"
+              },
+              "fastestKill": -238664203,
+              "lockedIn": true,
+              "medianPercent": 45.0084,
+              "rankPercent": 75.0017,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 4
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 93.26,
+                "possiblePoints": 120,
+                "rank": 6719,
+                "rankPercent": 79.65044073546784,
+                "regionRank": 3519,
+                "serverRank": 239,
+                "total": 33013
+              },
+              "bestAmount": 260082567.80172,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912673,
+                "ilvl": 13,
+                "leaderboard": 0,
+                "per_second_amount": 260082567.80172,
+                "rank_id": 57417073,
+                "score": 384.27297794118,
+                "spec": 1,
+                "speed": -518192450
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 361753,
+                "name": "Seat of the Triumvirate"
+              },
+              "fastestKill": -258192450,
+              "lockedIn": true,
+              "medianPercent": 75.0012,
+              "rankPercent": 79.9994,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 3
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 82.28,
+                "possiblePoints": 120,
+                "rank": 9806,
+                "rankPercent": 70.37137763273199,
+                "regionRank": 5097,
+                "serverRank": 310,
+                "total": 33093
+              },
+              "bestAmount": 240081134.40167,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912674,
+                "ilvl": 12,
+                "leaderboard": 0,
+                "per_second_amount": 240081134.40167,
+                "rank_id": 54795670,
+                "score": 373.10533482143,
+                "spec": 1,
+                "speed": -478683119
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 61209,
+                "name": "Skyreach"
+              },
+              "fastestKill": -238683119,
+              "lockedIn": true,
+              "medianPercent": 40.8181,
+              "rankPercent": 71.6317,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 2
+            },
+            {
+              "allStars": {
+                "partition": 1,
+                "points": 92.37,
+                "possiblePoints": 120,
+                "rank": 9471,
+                "rankPercent": 80.42539118212447,
+                "regionRank": 4723,
+                "serverRank": 298,
+                "total": 48379
+              },
+              "bestAmount": 240107445.82884,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912665,
+                "ilvl": 12,
+                "leaderboard": 0,
+                "per_second_amount": 240107445.82884,
+                "rank_id": 54762636,
+                "score": 375.12202651515,
+                "spec": 1,
+                "speed": -478554443
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12805,
+                "name": "Windrunner Spire"
+              },
+              "fastestKill": -238554443,
+              "lockedIn": true,
+              "medianPercent": 80.0019,
+              "rankPercent": 80.0019,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 1
+            }
+          ],
+          "size": 5,
+          "zone": 47
+        },
+        "hps": {
+          "allStars": [],
+          "bestPerformanceAverage": 54.36583516383664,
+          "difficulty": 10,
+          "medianPerformanceAverage": 42.20881957884551,
+          "metric": "hps",
+          "partition": 1,
+          "rankings": [
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 35.999836931791265,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 120000769.60037,
+              "bestRank": {
+                "affixes": 845,
+                "class": 9,
+                "fight_metadata": 912669,
+                "ilvl": 6,
+                "leaderboard": 0,
+                "per_second_amount": 120000769.60037,
+                "rank_id": 38282154,
+                "score": 242.39497916667,
+                "spec": 1,
+                "speed": -238794959
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 112526,
+                "name": "Algeth'ar Academy"
+              },
+              "fastestKill": -118794959,
+              "lockedIn": true,
+              "medianPercent": 13.332892684514867,
+              "rankPercent": 13.332892684514867,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 1
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 103.99880602599544,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 280002125.6964,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912666,
+                "ilvl": 14,
+                "leaderboard": 0,
+                "per_second_amount": 280002125.6964,
+                "rank_id": 59632806,
+                "score": 400.4846875,
+                "spec": 1,
+                "speed": -558258367
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12811,
+                "name": "Magisters' Terrace"
+              },
+              "fastestKill": -278258367,
+              "lockedIn": false,
+              "medianPercent": 71.37889634978931,
+              "rankPercent": 89.99889461409907,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 3
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 41.99978612947629,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 140001740.62579,
+              "bestRank": {
+                "affixes": 844,
+                "class": 9,
+                "fight_metadata": 912670,
+                "ilvl": 7,
+                "leaderboard": 0,
+                "per_second_amount": 140001740.62579,
+                "rank_id": 45324063,
+                "score": 266.56708333333,
+                "spec": 1,
+                "speed": -278366742
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12874,
+                "name": "Maisara Caverns"
+              },
+              "fastestKill": -138366742,
+              "lockedIn": true,
+              "medianPercent": 13.33273074059683,
+              "rankPercent": 14.999820399604602,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 3
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 53.99979874395275,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 180000944.97985,
+              "bestRank": {
+                "affixes": 844,
+                "class": 9,
+                "fight_metadata": 912671,
+                "ilvl": 9,
+                "leaderboard": 0,
+                "per_second_amount": 180000944.97985,
+                "rank_id": 47092255,
+                "score": 294.34775,
+                "spec": 1,
+                "speed": -358408692
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12915,
+                "name": "Nexus-Point Xenas"
+              },
+              "fastestKill": -178408692,
+              "lockedIn": true,
+              "medianPercent": 20.116999971793625,
+              "rankPercent": 20.116999971793625,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 1
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 81.9994113602003,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 240001361.1664,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912672,
+                "ilvl": 12,
+                "leaderboard": 0,
+                "per_second_amount": 240001361.1664,
+                "rank_id": 53979606,
+                "score": 374.67089583333,
+                "spec": 1,
+                "speed": -478664203
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 10658,
+                "name": "Pit of Saron"
+              },
+              "fastestKill": -238664203,
+              "lockedIn": true,
+              "medianPercent": 33.030332403843516,
+              "rankPercent": 69.99948187853144,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 4
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 93.6839587467344,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 260002406.29858,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912673,
+                "ilvl": 13,
+                "leaderboard": 0,
+                "per_second_amount": 260002406.29858,
+                "rank_id": 57417073,
+                "score": 384.27297794118,
+                "spec": 1,
+                "speed": -518192450
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 361753,
+                "name": "Seat of the Triumvirate"
+              },
+              "fastestKill": -258192450,
+              "lockedIn": true,
+              "medianPercent": 69.99985430177782,
+              "rankPercent": 79.99987161204778,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 3
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 81.99974123985982,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 240001829.10984,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912674,
+                "ilvl": 12,
+                "leaderboard": 0,
+                "per_second_amount": 240001829.10984,
+                "rank_id": 54795670,
+                "score": 373.10533482143,
+                "spec": 1,
+                "speed": -478683119
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 61209,
+                "name": "Skyreach"
+              },
+              "fastestKill": -238683119,
+              "lockedIn": true,
+              "medianPercent": 39.99996130652023,
+              "rankPercent": 69.99983127817393,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 2
+            },
+            {
+              "allStars": {
+                "partition": 0,
+                "points": 88.47887334562897,
+                "possiblePoints": 120,
+                "rank": "-",
+                "rankPercent": "-",
+                "regionRank": "-",
+                "total": 0
+              },
+              "bestAmount": 240002431.78719,
+              "bestRank": {
+                "affixes": 859,
+                "class": 9,
+                "fight_metadata": 912665,
+                "ilvl": 12,
+                "leaderboard": 0,
+                "per_second_amount": 240002431.78719,
+                "rank_id": 54762636,
+                "score": 375.12202651515,
+                "spec": 1,
+                "speed": -478554443
+              },
+              "bestSpec": "Elemental",
+              "encounter": {
+                "id": 12805,
+                "name": "Windrunner Spire"
+              },
+              "fastestKill": -238554443,
+              "lockedIn": true,
+              "medianPercent": 76.47888887192785,
+              "rankPercent": 76.47888887192785,
+              "rankTooltip": "Dungeon scores update immediately, while dungeon ranks update once per day.",
+              "spec": "Elemental",
+              "totalKills": 1
+            }
+          ],
+          "size": 5,
+          "zone": 47
+        },
+        "id": 71444925,
+        "name": "Tàrzán",
+        "server": {
+          "name": "Twisting Nether",
+          "slug": "twisting-nether"
+        }
+      }
+    }
+  }
+}

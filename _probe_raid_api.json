@@ -1,0 +1,4 @@
+{
+  "error": "Too many requests. The owner of this API key can subscribe on Patreon to increase their request limit.",
+  "status": 429
+}

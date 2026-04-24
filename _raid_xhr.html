@@ -1,0 +1,741 @@
+<div id="partitions-container" style="font-size:13px; line-height:20px; display:flex; border-bottom:1px solid #555555; display:flex; flex-direction:row-reverse; justify-content:space-between">
+
+
+
+<div class="partition-tabs" style="flex:1">
+	
+<a id="partitions-tab--1" class="partition-tab selected" onload="setPartition(-1, this)">All</a>
+
+
+
+
+<a id="partitions-tab-1" class="partition-tab " onload="setPartition(1, this)">12.0</a>
+
+
+
+
+
+
+<a id="partitions-tab-2" class="partition-tab " onload="setPartition(2, this)">12.0.5</a>
+
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+<div style="display:flex">
+	
+<div id="detailed-graph" class="detailed-graph" style="border-right:1px solid #555555; border-bottom:1px solid #555555"></div>
+
+<div id="top-box">
+
+<div class="best-perf-avg-caption">
+ Heroic</div>
+
+<div class="stats">
+<div class="best-perf-avg">
+
+Best Perf. Avg
+
+<br>
+<b style="font-size:32px" class="rare">55.8
+	</b>
+</div>
+<div class="median-perf-avg">
+<table class="median-and-all-star"><tr><td style="text-align:right">Median Perf. Avg:<td style="text-align:left" class="uncommon">
+46.3
+<tr><td style="text-align:right">Kills Logged:<td style="text-align:left">8
+</table>
+</div>
+
+</div>
+
+
+<div class="asp-list">
+	<div class='top-box-asp'>All Star Points:</div>
+	<div class="top-box-asp " title="38.4%"><span class="primary">
+            228.42
+        </span>
+	<span>
+                                    (<span class="all-stars-rank uncommon">25431</span>)
+                            </span>
+ <span>(12.0)</span>
+
+ <img src="https://assets.rpglogs.com/img/warcraft/icons/Paladin-Holy.jpg" alt="Paladin-Holy" class="tiny-icon">
+	</div>
+
+
+</div>
+</div>
+</div>
+</div>
+
+<script>
+
+var chart = $('#detailed-graph').highcharts({
+        chart: {
+            type: 'column', backgroundColor:'transparent', borderColor: 'transparent'
+        },
+        title: {
+            text: null
+        },
+        xAxis: {
+            categories: [
+			"Imperator Averzian", 
+			"Vorasius", 
+			"Fallen-King Salhadaar", 
+			"Chimaerus, the Undreamt God", 
+            ]
+        },
+        yAxis: [{
+            min: 0,
+            max: 100,
+            title: {
+                text: 'Perf %'
+            }
+        }],
+        credits: { enabled: false},
+        legend: {
+            enabled: true,
+            align: "center",
+            verticalAlign: "bottom",
+            borderRadius: 0,
+            borderColor: "#333333",
+            backgroundColor: "black",
+            padding:8
+        },
+        tooltip: {
+            shared: true
+        },
+        plotOptions: {
+            column: {
+                grouping: false,
+                shadow: false,
+                borderWidth: 0
+            }
+        },
+        series: [{
+            name: 'Median',
+            color: 'rgba(165,170,217,1)',
+            data: [
+				41.90, // Weird php 7.4 issue where it hates E-5 notation etc.
+				31.36, // Weird php 7.4 issue where it hates E-5 notation etc.
+				54.52, // Weird php 7.4 issue where it hates E-5 notation etc.
+				57.53, // Weird php 7.4 issue where it hates E-5 notation etc.
+            ],
+            pointPadding: 0.3
+         }, {
+            name: 'Best',
+            color: 'rgba(126,86,134,.9)',
+            data: [
+				59.21, // Weird php 7.4 issue where it hates E-5 notation etc.
+				33.78, // Weird php 7.4 issue where it hates E-5 notation etc.
+				64.11, // Weird php 7.4 issue where it hates E-5 notation etc.
+				66.21, // Weird php 7.4 issue where it hates E-5 notation etc.
+            ],
+            pointPadding: 0.4
+        }]
+    });
+</script>
+
+<div style="flex:1">
+
+
+<div style="margin:5px">
+<table id="boss-table-46" class="rank-table boss-table summary-table"><thead><tr><th data-priority="1" class="all verbose" rowspan=2>Boss<th data-priority="2" class="all verbose" rowspan=2>Best %
+<th rowspan=2 data-priority="5" class="verbose best-per-second-header">Highest HPS
+
+<th class="verbose" rowspan=2>Kills
+	
+<th class="verbose" rowspan=2>Fastest
+
+        
+<th data-priority="4" class="verbose" rowspan=2>Med
+
+<th data-priority="3" class="verbose" colspan=2>All Stars
+	
+</tr>
+<tr><th data-priority="3" class="verbose">Points<th data-priority="3" class="verbose">Rank
+</tr>
+
+</thead>
+<tbody>
+
+<tr class="  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000000$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3176-icon.jpg?v=3" alt="Imperator Averzian" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3176, this)" class="Boss zone-boss-cell">Imperator Averzian</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">2</span> Kills, Fastest Kill: <span class="primary">4:02
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell rare">
+    <span style="display:none">05921$</span>
+    59
+<img src="https://assets.rpglogs.com/img/warcraft/icons/actors.jpg?v=35" alt="Paladin-Holy" class="tiny-icon sprite actor-sprite-Paladin-Holy">
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0728467$</span>
+    72,846.7
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00002$</span>
+    2
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00242656$</span>4:02
+
+    
+<td class="rank-percent verbose uncommon">
+    <span style="display:none">04190$</span>
+    41
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">05988$</span>
+    59.88
+<td class="rank-percent verbose rare" title="51.7%">
+    <span style="display:none">00157480$</span>
+                    15748
+        </td>
+
+
+</tr>
+<tr class="  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000001$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3177-icon.jpg?v=3" alt="Vorasius" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3177, this)" class="Boss zone-boss-cell">Vorasius</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">2</span> Kills, Fastest Kill: <span class="primary">5:04
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell uncommon">
+    <span style="display:none">03378$</span>
+    33
+<img src="https://assets.rpglogs.com/img/warcraft/icons/actors.jpg?v=35" alt="Paladin-Holy" class="tiny-icon sprite actor-sprite-Paladin-Holy">
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0724614$</span>
+    72,461.4
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00002$</span>
+    2
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00304312$</span>5:04
+
+    
+<td class="rank-percent verbose uncommon">
+    <span style="display:none">03136$</span>
+    31
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">05291$</span>
+    52.91
+<td class="rank-percent verbose uncommon" title="30.1%">
+    <span style="display:none">00223310$</span>
+                    22331
+        </td>
+
+
+</tr>
+<tr class="  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000002$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3179-icon.jpg?v=3" alt="Fallen-King Salhadaar" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3179, this)" class="Boss zone-boss-cell">Fallen-King Salhadaar</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">2</span> Kills, Fastest Kill: <span class="primary">5:39
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell rare">
+    <span style="display:none">06411$</span>
+    64
+<img src="https://assets.rpglogs.com/img/warcraft/icons/actors.jpg?v=35" alt="Paladin-Holy" class="tiny-icon sprite actor-sprite-Paladin-Holy">
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0815013$</span>
+    81,501.3
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00002$</span>
+    2
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00339098$</span>5:39
+
+    
+<td class="rank-percent verbose rare">
+    <span style="display:none">05452$</span>
+    54
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">05448$</span>
+    54.48
+<td class="rank-percent verbose uncommon" title="45.7%">
+    <span style="display:none">00170760$</span>
+                    17076
+        </td>
+
+
+</tr>
+<tr class="unkilled  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000003$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3178-icon.jpg?v=3" alt="Vaelgor & Ezzorak" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3178, this)" class="Boss zone-boss-cell">Vaelgor & Ezzorak</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">-</span> Kills, Fastest Kill: <span class="primary">-
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell common">
+    <span style="display:none">00000$</span>
+    -
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0000000$</span>
+    -
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000$</span>
+    0
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000000$</span>-
+
+    
+<td class="rank-percent verbose common">
+    <span style="display:none">00000$</span>
+    -
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">-$</span>
+    -
+<td class="rank-percent verbose " title="">
+    <span style="display:none">00000000$</span>
+                    -
+        </td>
+
+
+</tr>
+<tr class="unkilled  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000004$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3180-icon.jpg?v=3" alt="Lightblinded Vanguard" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3180, this)" class="Boss zone-boss-cell">Lightblinded Vanguard</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">-</span> Kills, Fastest Kill: <span class="primary">-
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell common">
+    <span style="display:none">00000$</span>
+    -
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0000000$</span>
+    -
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000$</span>
+    0
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000000$</span>-
+
+    
+<td class="rank-percent verbose common">
+    <span style="display:none">00000$</span>
+    -
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">-$</span>
+    -
+<td class="rank-percent verbose " title="">
+    <span style="display:none">00000000$</span>
+                    -
+        </td>
+
+
+</tr>
+<tr class="unkilled  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000005$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3181-icon.jpg?v=3" alt="Crown of the Cosmos" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3181, this)" class="Boss zone-boss-cell">Crown of the Cosmos</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">-</span> Kills, Fastest Kill: <span class="primary">-
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell common">
+    <span style="display:none">00000$</span>
+    -
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0000000$</span>
+    -
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000$</span>
+    0
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000000$</span>-
+
+    
+<td class="rank-percent verbose common">
+    <span style="display:none">00000$</span>
+    -
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">-$</span>
+    -
+<td class="rank-percent verbose " title="">
+    <span style="display:none">00000000$</span>
+                    -
+        </td>
+
+
+</tr>
+<tr class="  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000006$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3306-icon.jpg?v=3" alt="Chimaerus, the Undreamt God" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3306, this)" class="Boss zone-boss-cell">Chimaerus, the Undreamt God</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">2</span> Kills, Fastest Kill: <span class="primary">8:34
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell rare">
+    <span style="display:none">06621$</span>
+    66
+<img src="https://assets.rpglogs.com/img/warcraft/icons/actors.jpg?v=35" alt="Paladin-Holy" class="tiny-icon sprite actor-sprite-Paladin-Holy">
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0798335$</span>
+    79,833.6
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00002$</span>
+    2
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00514750$</span>8:34
+
+    
+<td class="rank-percent verbose rare">
+    <span style="display:none">05753$</span>
+    57
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">06115$</span>
+    61.15
+<td class="rank-percent verbose rare" title="51.5%">
+    <span style="display:none">00160990$</span>
+                    16099
+        </td>
+
+
+</tr>
+<tr class="unkilled  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000007$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3182-icon.jpg?v=3" alt="Belo'ren, Child of Al'ar" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3182, this)" class="Boss zone-boss-cell">Belo'ren, Child of Al'ar</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">-</span> Kills, Fastest Kill: <span class="primary">-
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell common">
+    <span style="display:none">00000$</span>
+    -
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0000000$</span>
+    -
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000$</span>
+    0
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000000$</span>-
+
+    
+<td class="rank-percent verbose common">
+    <span style="display:none">00000$</span>
+    -
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">-$</span>
+    -
+<td class="rank-percent verbose " title="">
+    <span style="display:none">00000000$</span>
+                    -
+        </td>
+
+
+</tr>
+<tr class="unkilled  ">
+<td>
+<div style="display:flex;flex-direction:row;align-items:center">
+<div style="flex:1">
+<span style="display:none">00000008$</span>
+<img src="https://assets.rpglogs.com/img/warcraft/bosses/3183-icon.jpg?v=3" alt="Midnight Falls" class="boss-icon" onerror="this.src='https://assets.rpglogs.com/img/warcraft/abilities/inv_misc_questionmark.jpg'">
+<a href="#" onload="setBoss(3183, this)" class="Boss zone-boss-cell">Midnight Falls</a>
+<!--<span class="fastest-kill-row"><br><span class="counter">-</span> Kills, Fastest Kill: <span class="primary">-
+
+</span></span>
+-->
+
+</div>
+
+<div class="simple-tooltip-container">
+    <div class="simple-tooltip-visible-content">
+        <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener" class="not-locked-message">Not Locked In</a>
+    </div>
+    <div class="simple-tooltip-content">
+        <div>Parses will lock in once every 24 hours, starting at noon UTC.</div>
+        <div style="text-align: right; margin-top: 5px;">
+            <a href="https://www.archon.gg/wow/articles/help/rankings-and-parses#lock-in" target="_blank" rel="noopener">More Info</a>
+        </div>
+    </div>
+</div>
+
+<td class="rank-percent hist-cell common">
+    <span style="display:none">00000$</span>
+    -
+
+
+<td class="rank-per-second verbose primary">
+    <span style="display:none">0000000$</span>
+    -
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000$</span>
+    0
+</td>
+
+<td class="verbose main-table-number kills-cell">
+    <span style="display:none">00000000$</span>-
+
+    
+<td class="rank-percent verbose common">
+    <span style="display:none">00000$</span>
+    -
+</td>
+
+<td class="all-star-points verbose primary">
+<span style="display:none">-$</span>
+    -
+<td class="rank-percent verbose " title="">
+    <span style="display:none">00000000$</span>
+                    -
+        </td>
+
+
+</tr>
+
+</tbody>
+
+</table>
+</div>
+
+</div>
+
+<script>
+	$("#boss-table-46").dataTable({"responsive": { "details": false },"bJQueryUI": true,  "bPaginate": false,
+	"bLengthChange": false,
+	"bFilter": false,
+	"bInfo": false,
+	"bAutoWidth": false,
+	"aoColumns": [ { "sType": "inner-text" }, { "sType": "formatted-num" }, { "sType": "formatted-num" }, { "sType": "formatted-num" }, { "sType": "formatted-num" },
+                { "sType": "formatted-num" }
+	, { "sType": "formatted-num" }
+	, { "sType": "formatted-num" }
+
+],
+	"aaSorting": []
+});
+</script>
+
+    <script>
+    $('#bracket-tab').show();
+    </script>
+

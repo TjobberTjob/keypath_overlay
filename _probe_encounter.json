@@ -1,0 +1,730 @@
+{
+  "data": {
+    "characterData": {
+      "character": {
+        "d0": {
+          "averagePerformance": 13.329189614041894,
+          "bestAmount": 53446.649529993534,
+          "difficulty": 10,
+          "fastestKill": 1205041,
+          "medianPerformance": 13.329189614041894,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                160
+              ],
+              "amount": 53446.649529993534,
+              "bestSpec": "Elemental",
+              "bracketData": 6,
+              "class": 9,
+              "duration": 1205041,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 13.329189614041894,
+              "historicalTotalParses": 23326,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 13.329189614041894,
+              "rankTotalParses": 23326,
+              "report": {
+                "code": "g8YCvhtxkZ6VaRWq",
+                "fightID": 3,
+                "startTime": 1775855053428
+              },
+              "score": 242.39497916667,
+              "spec": "Elemental",
+              "startTime": 1775857639861,
+              "todayPercent": 9.999408956800028,
+              "todayTotalParses": 34275
+            }
+          ],
+          "totalKills": 1,
+          "zone": 47
+        },
+        "d1": {
+          "averagePerformance": 59.444458490890185,
+          "bestAmount": 108905.89407002926,
+          "difficulty": 10,
+          "fastestKill": 1171557,
+          "medianPerformance": 75.00303130228497,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 108905.89407002926,
+              "bestSpec": "Elemental",
+              "bracketData": 14,
+              "class": 9,
+              "duration": 1741633,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 89.98871476669925,
+              "historicalTotalParses": 35617,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "bronze",
+              "rankPercent": 89.98871476669925,
+              "rankTotalParses": 35617,
+              "report": {
+                "code": "3VFDGz9KfjybgmXd",
+                "fightID": 3,
+                "startTime": 1776698324475
+              },
+              "score": 400.4846875,
+              "spec": "Elemental",
+              "startTime": 1776701038786,
+              "todayPercent": 89.98871476669925,
+              "todayTotalParses": 35617
+            },
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 116139.36601999402,
+              "bestSpec": "Elemental",
+              "bracketData": 12,
+              "class": 9,
+              "duration": 1448531,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 75.00303130228497,
+              "historicalTotalParses": 32929,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 75.00303130228497,
+              "rankTotalParses": 32929,
+              "report": {
+                "code": "j1Ap4kMt2FKnCdYm",
+                "fightID": 2,
+                "startTime": 1776493479733
+              },
+              "score": 375.87259191176,
+              "spec": "Elemental",
+              "startTime": 1776496102990,
+              "todayPercent": 75.00133626822421,
+              "todayTotalParses": 35617
+            },
+            {
+              "affixes": [
+                9,
+                162
+              ],
+              "amount": 113734.73164001109,
+              "bestSpec": "Elemental",
+              "bracketData": 7,
+              "class": 9,
+              "duration": 1171557,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 13.341629403686344,
+              "historicalTotalParses": 34379,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "gold",
+              "rankPercent": 13.341629403686344,
+              "rankTotalParses": 34379,
+              "report": {
+                "code": "GRW1tqzBbYnHmVhD",
+                "fightID": 1,
+                "startTime": 1776591074267
+              },
+              "score": 275,
+              "spec": "Elemental",
+              "startTime": 1776591074560,
+              "todayPercent": 13.34109005303688,
+              "todayTotalParses": 35617
+            }
+          ],
+          "totalKills": 3,
+          "zone": 47
+        },
+        "d2": {
+          "averagePerformance": 10.10232854698091,
+          "bestAmount": 63549.94067001343,
+          "difficulty": 10,
+          "fastestKill": 1214172,
+          "medianPerformance": 13.329772711274943,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                10,
+                160
+              ],
+              "amount": 63549.94067001343,
+              "bestSpec": "Elemental",
+              "bracketData": 7,
+              "class": 9,
+              "duration": 1633258,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 15.001748001654708,
+              "historicalTotalParses": 23925,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "bronze",
+              "rankPercent": 15.001748001654708,
+              "rankTotalParses": 23925,
+              "report": {
+                "code": "zPfhRx83KaXYDyL6",
+                "fightID": 41,
+                "startTime": 1776085840980
+              },
+              "score": 266.56708333333,
+              "spec": "Elemental",
+              "startTime": 1776110945746,
+              "todayPercent": 13.334977943295852,
+              "todayTotalParses": 30078
+            },
+            {
+              "affixes": [
+                160
+              ],
+              "amount": 62477.14821000397,
+              "bestSpec": "Elemental",
+              "bracketData": 6,
+              "class": 9,
+              "duration": 1214172,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 13.329772711274943,
+              "historicalTotalParses": 20612,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 13.329772711274943,
+              "rankTotalParses": 20612,
+              "report": {
+                "code": "tjwbdQTarmAPg17h",
+                "fightID": 5,
+                "startTime": 1775841489907
+              },
+              "score": 244.50431818182,
+              "spec": "Elemental",
+              "startTime": 1775849200522,
+              "todayPercent": 10.001042737407577,
+              "todayTotalParses": 30078
+            },
+            {
+              "affixes": [
+                165
+              ],
+              "amount": 50068.22545199841,
+              "bestSpec": "Elemental",
+              "bracketData": 2,
+              "class": 9,
+              "duration": 1317778,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 1.9754649280130776,
+              "historicalTotalParses": 17505,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 1.9754649280130776,
+              "rankTotalParses": 17505,
+              "report": {
+                "code": "9prRYLjn6gD2PG7b",
+                "fightID": 1,
+                "startTime": 1775569670991
+              },
+              "score": 167.54208333333,
+              "spec": "Elemental",
+              "startTime": 1775572449111,
+              "todayPercent": 1.0011624814785711,
+              "todayTotalParses": 30078
+            }
+          ],
+          "totalKills": 3,
+          "zone": 47
+        },
+        "d3": {
+          "averagePerformance": 22.034748386697274,
+          "bestAmount": 67935.06033998728,
+          "difficulty": 10,
+          "fastestKill": 1591308,
+          "medianPerformance": 22.034748386697274,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                10,
+                160
+              ],
+              "amount": 67935.06033998728,
+              "bestSpec": "Elemental",
+              "bracketData": 9,
+              "class": 9,
+              "duration": 1591308,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 22.034748386697274,
+              "historicalTotalParses": 30660,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "bronze",
+              "rankPercent": 22.034748386697274,
+              "rankTotalParses": 30660,
+              "report": {
+                "code": "qHh6XafVMcrF4NjR",
+                "fightID": 10,
+                "startTime": 1776174909000
+              },
+              "score": 294.34775,
+              "spec": "Elemental",
+              "startTime": 1776199008991,
+              "todayPercent": 20.000798203649317,
+              "todayTotalParses": 37193
+            }
+          ],
+          "totalKills": 1,
+          "zone": 47
+        },
+        "d4": {
+          "averagePerformance": 43.755191050247575,
+          "bestAmount": 121577.21270999312,
+          "difficulty": 10,
+          "fastestKill": 1086547,
+          "medianPerformance": 45.00836604071631,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 121577.21270999312,
+              "bestSpec": "Elemental",
+              "bracketData": 12,
+              "class": 9,
+              "duration": 1335797,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 75.00171967291529,
+              "historicalTotalParses": 33410,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 75.00171967291529,
+              "rankTotalParses": 33410,
+              "report": {
+                "code": "bGQyrMknBp6Kjqzc",
+                "fightID": 2,
+                "startTime": 1776460065782
+              },
+              "score": 374.67089583333,
+              "spec": "Elemental",
+              "startTime": 1776461957026,
+              "todayPercent": 74.52629697531628,
+              "todayTotalParses": 36217
+            },
+            {
+              "affixes": [
+                9,
+                10,
+                162
+              ],
+              "amount": 108900.1147699952,
+              "bestSpec": "Elemental",
+              "bracketData": 10,
+              "class": 9,
+              "duration": 1086547,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 47.364346092267894,
+              "historicalTotalParses": 31935,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 47.364346092267894,
+              "rankTotalParses": 31935,
+              "report": {
+                "code": "4cJYBhb8MyrpRKnv",
+                "fightID": 1,
+                "startTime": 1776417290801
+              },
+              "score": 334.86360416667,
+              "spec": "Elemental",
+              "startTime": 1776417389803,
+              "todayPercent": 44.98511260540893,
+              "todayTotalParses": 36217
+            },
+            {
+              "affixes": [
+                9,
+                10,
+                162
+              ],
+              "amount": 97777.27336001396,
+              "bestSpec": "Elemental",
+              "bracketData": 10,
+              "class": 9,
+              "duration": 1094557,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 42.65238598916472,
+              "historicalTotalParses": 31935,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 42.65238598916472,
+              "rankTotalParses": 31935,
+              "report": {
+                "code": "mCyVTDabdA3ft2LH",
+                "fightID": 1,
+                "startTime": 1776405679460
+              },
+              "score": 334.69672916667,
+              "spec": "Elemental",
+              "startTime": 1776405807099,
+              "todayPercent": 40.87049046335907,
+              "todayTotalParses": 36217
+            },
+            {
+              "affixes": [
+                160
+              ],
+              "amount": 61690.79170000553,
+              "bestSpec": "Elemental",
+              "bracketData": 6,
+              "class": 9,
+              "duration": 1520509,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 10.002312446642396,
+              "historicalTotalParses": 24535,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "bronze",
+              "rankPercent": 10.002312446642396,
+              "rankTotalParses": 24535,
+              "report": {
+                "code": "3KmqrkTz14nXfCch",
+                "fightID": 31,
+                "startTime": 1775827096529
+              },
+              "score": 235.82272916667,
+              "spec": "Elemental",
+              "startTime": 1775868718171,
+              "todayPercent": 9.99352405038296,
+              "todayTotalParses": 36217
+            }
+          ],
+          "totalKills": 4,
+          "zone": 47
+        },
+        "d5": {
+          "averagePerformance": 56.66722566294504,
+          "bestAmount": 82567.80171999335,
+          "difficulty": 10,
+          "fastestKill": 1235841,
+          "medianPerformance": 75.00119287099278,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 82567.80171999335,
+              "bestSpec": "Elemental",
+              "bracketData": 13,
+              "class": 9,
+              "duration": 1807550,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 79.999388743479,
+              "historicalTotalParses": 33013,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "bronze",
+              "rankPercent": 79.999388743479,
+              "rankTotalParses": 33013,
+              "report": {
+                "code": "cv8FzCWHZNAqXgPb",
+                "fightID": 9,
+                "startTime": 1776586156091
+              },
+              "score": 384.27297794118,
+              "spec": "Elemental",
+              "startTime": 1776602420289,
+              "todayPercent": 79.999388743479,
+              "todayTotalParses": 33013
+            },
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 97783.54914999008,
+              "bestSpec": "Elemental",
+              "bracketData": 12,
+              "class": 9,
+              "duration": 1286061,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 75.00119287099278,
+              "historicalTotalParses": 30378,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 75.00119287099278,
+              "rankTotalParses": 30378,
+              "report": {
+                "code": "vAnz4y82adrNWwpm",
+                "fightID": 2,
+                "startTime": 1776501483679
+              },
+              "score": 378.85917279412,
+              "spec": "Elemental",
+              "startTime": 1776501570239,
+              "todayPercent": 74.381087610026,
+              "todayTotalParses": 33013
+            },
+            {
+              "affixes": [
+                10,
+                160
+              ],
+              "amount": 64426.9497500062,
+              "bestSpec": "Elemental",
+              "bracketData": 7,
+              "class": 9,
+              "duration": 1235841,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 15.001095374363326,
+              "historicalTotalParses": 22426,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 15.001095374363326,
+              "rankTotalParses": 22426,
+              "report": {
+                "code": "DyAPJjrVLc1QCNG8",
+                "fightID": 22,
+                "startTime": 1775773740545
+              },
+              "score": 274.78233455882,
+              "spec": "Elemental",
+              "startTime": 1775866820343,
+              "todayPercent": 13.33159868395961,
+              "todayTotalParses": 33013
+            }
+          ],
+          "totalKills": 3,
+          "zone": 47
+        },
+        "d6": {
+          "averagePerformance": 40.8181404912743,
+          "bestAmount": 81134.4016700089,
+          "difficulty": 10,
+          "fastestKill": 1005401,
+          "medianPerformance": 40.8181404912743,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 81134.4016700089,
+              "bestSpec": "Elemental",
+              "bracketData": 12,
+              "class": 9,
+              "duration": 1316881,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 71.63172662064072,
+              "historicalTotalParses": 30495,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 71.63172662064072,
+              "rankTotalParses": 30495,
+              "report": {
+                "code": "78kvTHcw9WLh3xa6",
+                "fightID": 2,
+                "startTime": 1776497822726
+              },
+              "score": 373.10533482143,
+              "spec": "Elemental",
+              "startTime": 1776500085073,
+              "todayPercent": 70.18993925941601,
+              "todayTotalParses": 33093
+            },
+            {
+              "affixes": [
+                160
+              ],
+              "amount": 55039.32062999904,
+              "bestSpec": "Elemental",
+              "bracketData": 6,
+              "class": 9,
+              "duration": 1005401,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 10.004554361907877,
+              "historicalTotalParses": 22445,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "gold",
+              "rankPercent": 10.004554361907877,
+              "rankTotalParses": 22445,
+              "report": {
+                "code": "cHMPYXdyzbv8BKjF",
+                "fightID": 1,
+                "startTime": 1775861881519
+              },
+              "score": 245,
+              "spec": "Elemental",
+              "startTime": 1775861977637,
+              "todayPercent": 9.999049553024529,
+              "todayTotalParses": 33093
+            }
+          ],
+          "totalKills": 2,
+          "zone": 47
+        },
+        "d7": {
+          "averagePerformance": 80.0019261205313,
+          "bestAmount": 107445.82883998752,
+          "difficulty": 10,
+          "fastestKill": 1445557,
+          "medianPerformance": 80.0019261205313,
+          "metric": "dps",
+          "partition": 1,
+          "ranks": [
+            {
+              "affixes": [
+                9,
+                10,
+                147
+              ],
+              "amount": 107445.82883998752,
+              "bestSpec": "Elemental",
+              "bracketData": 12,
+              "class": 9,
+              "duration": 1445557,
+              "faction": 1,
+              "guild": {
+                "faction": null,
+                "id": null,
+                "name": null
+              },
+              "historicalPercent": 80.0019261205313,
+              "historicalTotalParses": 44882,
+              "leaderboard": 0,
+              "lockedIn": true,
+              "medal": "silver",
+              "rankPercent": 80.0019261205313,
+              "rankTotalParses": 44882,
+              "report": {
+                "code": "7mNJ8MZ3vbhG2LPx",
+                "fightID": 1,
+                "startTime": 1776497782979
+              },
+              "score": 375.12202651515,
+              "spec": "Elemental",
+              "startTime": 1776497917889,
+              "todayPercent": 80.00052658930225,
+              "todayTotalParses": 48379
+            }
+          ],
+          "totalKills": 1,
+          "zone": 47
+        },
+        "id": 71444925,
+        "name": "Tàrzán"
+      }
+    }
+  }
+}

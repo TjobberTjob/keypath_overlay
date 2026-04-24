@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  margin: 0;
+  background: transparent;
+  color: #fff;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Overlay window opts in to max-content sizing so the Tauri window frame
+   shrinks to match the tan chrome exactly (rest is transparent). The
+   dashboard window does NOT — it's a normal fixed-size window and must
+   fill 100% of its viewport. */
+body.overlay-window,
+body.overlay-window #root {
+  overflow: hidden;
+  width: max-content;
+  height: max-content;
+}
+body.overlay-window .wcl-scroll {
+  /* roster scroll cap re-enables overflow inside the cap */
+}
+
+/* Custom scrollbar for the roster cap — matches the tan/navy tooltip
+   palette so it doesn't look like a stock webview artefact. */
+.wcl-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.wcl-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.wcl-scroll::-webkit-scrollbar-thumb {
+  background: #7A6B43;
+  border-radius: 4px;
+}
+.wcl-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9B8858;
+}
